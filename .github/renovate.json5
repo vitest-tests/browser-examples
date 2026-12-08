@@ -1,15 +1,23 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["config:base", "schedule:weekly", "group:allNonMajor"],
+  "extends": ["config:recommended", "schedule:weekly", "group:allNonMajor"],
   "labels": ["dependencies"],
   "rangeStrategy": "bump",
+  // Align with `minimumReleaseAge` in pnpm-workspace.yaml (10080 minutes) so Renovate does
+  // not propose versions that pnpm's supply-chain check would reject as too new.
+  "minimumReleaseAge": "7 days",
   "packageRules": [
     {
-      "depTypeList": ["peerDependencies"],
+      "matchDepTypes": ["peerDependencies"],
       "enabled": false
     },
     {
-      "matchPaths": [
+      // Matches `minimumReleaseAgeExclude` in pnpm-workspace.yaml
+      "matchPackageNames": ["vitest", "@vitest/**"],
+      "minimumReleaseAge": null
+    },
+    {
+      "matchFileNames": [
         "examples/**"
       ],
       "matchUpdateTypes": [
