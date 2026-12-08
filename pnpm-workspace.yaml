@@ -1,6 +1,10 @@
 packages:
   - examples/*
   - fixtures/*
+minimumReleaseAge: 10080
+minimumReleaseAgeExclude:
+  - vitest
+  - '@vitest/*'
 overrides:
   playwright: ^1.65.1
   vite: ^8.3.8
