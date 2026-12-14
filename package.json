@@ -13,7 +13,7 @@
     "ecosystem-ci:before-test:low-disk": "pnpm --dir fixtures/low-disk setup 2 150"
   },
   "devDependencies": {
-    "playwright": "^1.65.1",
+    "playwright": "^1.65.2",
     "typescript": "^7.0.2"
   }
 }
