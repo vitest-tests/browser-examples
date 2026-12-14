@@ -5,8 +5,8 @@ settings:
   excludeLinksFromLockfile: false
 
 overrides:
-  playwright: ^1.65.1
-  vite: ^8.4.0
+  playwright: ^1.65.2
+  vite: ^8.4.1
   vitest: ^5.1.2
   '@vitest/browser-playwright': ^5.1.2
 
@@ -15,8 +15,8 @@ importers:
   .:
     devDependencies:
       playwright:
-        specifier: ^1.65.1
-        version: 1.65.1
+        specifier: ^1.65.2
+        version: 1.65.2
       typescript:
         specifier: ^7.0.2
         version: 7.0.2
@@ -28,28 +28,28 @@ importers:
         version: 6.4.1(marko@5.38.8(supports-color@7.2.0))(supports-color@7.2.0)
       '@marko/vite':
         specifier: ^4.1.12
-        version: 4.1.20(@marko/compiler@5.39.46(supports-color@7.2.0))(vite@8.4.0)
+        version: 4.1.20(@marko/compiler@5.39.46(supports-color@7.2.0))(vite@8.4.1)
       '@vitest/browser-playwright':
         specifier: ^5.1.2
-        version: 5.1.2(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.9.3))(playwright@1.65.1)(vite@8.4.0)(vitest@5.1.2)
+        version: 5.1.2(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.9.3))(playwright@1.65.2)(vite@8.4.1)(vitest@5.1.2)
       marko:
         specifier: ^5.35.5
         version: 5.38.8(supports-color@7.2.0)
       playwright:
-        specifier: ^1.65.1
-        version: 1.65.1
+        specifier: ^1.65.2
+        version: 1.65.2
       typescript:
         specifier: ^5.5.2
         version: 5.9.3
       vitest:
         specifier: ^5.1.2
-        version: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.9.3))(vite@8.4.0)
+        version: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.9.3))(vite@8.4.1)
 
   examples/preact:
     dependencies:
       '@preact/preset-vite':
         specifier: ^2.10.6
-        version: 2.10.6(@babel/core@7.28.5(supports-color@7.2.0))(preact@10.28.1)(rollup@4.62.3)(supports-color@7.2.0)(vite@8.4.0)
+        version: 2.10.6(@babel/core@7.28.5(supports-color@7.2.0))(preact@10.28.1)(rollup@4.62.3)(supports-color@7.2.0)(vite@8.4.1)
       '@testing-library/preact':
         specifier: ^3.2.4
         version: 3.2.4(preact@10.28.1)
@@ -59,43 +59,43 @@ importers:
     devDependencies:
       '@vitest/browser-playwright':
         specifier: ^5.1.2
-        version: 5.1.2(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.9.3))(playwright@1.65.1)(vite@8.4.0)(vitest@5.1.2)
+        version: 5.1.2(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.9.3))(playwright@1.65.2)(vite@8.4.1)(vitest@5.1.2)
       playwright:
-        specifier: ^1.65.1
-        version: 1.65.1
+        specifier: ^1.65.2
+        version: 1.65.2
       typescript:
         specifier: ^5.5.2
         version: 5.9.3
       vitest:
         specifier: ^5.1.2
-        version: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.9.3))(vite@8.4.0)
+        version: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.9.3))(vite@8.4.1)
 
   examples/qwik:
     devDependencies:
       '@builder.io/qwik':
         specifier: ^1.20.0
-        version: 1.20.0(vite@8.4.0)
+        version: 1.20.0(vite@8.4.1)
       '@builder.io/qwik-city':
         specifier: ^1.20.0
         version: 1.20.0(rollup@4.62.3)(supports-color@7.2.0)(typescript@5.8.3)
       '@vitest/browser-playwright':
         specifier: ^5.1.2
-        version: 5.1.2(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.8.3))(playwright@1.65.1)(vite@8.4.0)(vitest@5.1.2)
+        version: 5.1.2(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.8.3))(playwright@1.65.2)(vite@8.4.1)(vitest@5.1.2)
       playwright:
-        specifier: ^1.65.1
-        version: 1.65.1
+        specifier: ^1.65.2
+        version: 1.65.2
       typescript:
         specifier: ~5.8.3
         version: 5.8.3
       vite:
-        specifier: ^8.4.0
-        version: 8.4.0
+        specifier: ^8.4.1
+        version: 8.4.1
       vitest:
         specifier: ^5.1.2
-        version: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.8.3))(vite@8.4.0)
+        version: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.8.3))(vite@8.4.1)
       vitest-browser-qwik:
         specifier: ^0.1.0
-        version: 0.1.0(@builder.io/qwik@1.20.0(vite@8.4.0))(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0(supports-color@7.2.0))(msw@2.12.7(typescript@5.8.3))(vite@8.4.0)(vitest@5.1.2)
+        version: 0.1.0(@builder.io/qwik@1.20.0(vite@8.4.1))(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0(supports-color@7.2.0))(msw@2.12.7(typescript@5.8.3))(vite@8.4.1)(vitest@5.1.2)
 
   examples/react:
     devDependencies:
@@ -107,13 +107,13 @@ importers:
         version: 19.2.3(@types/react@19.2.7)
       '@vitejs/plugin-react':
         specifier: ^6.0.4
-        version: 6.0.4(vite@8.4.0)
+        version: 6.0.4(vite@8.4.1)
       '@vitest/browser-playwright':
         specifier: ^5.1.2
-        version: 5.1.2(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.8.3))(playwright@1.65.1)(vite@8.4.0)(vitest@5.1.2)
+        version: 5.1.2(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.8.3))(playwright@1.65.2)(vite@8.4.1)(vitest@5.1.2)
       playwright:
-        specifier: ^1.65.1
-        version: 1.65.1
+        specifier: ^1.65.2
+        version: 1.65.2
       react:
         specifier: ^19.1.0
         version: 19.2.3
@@ -125,7 +125,7 @@ importers:
         version: 5.8.3
       vitest:
         specifier: ^5.1.2
-        version: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.8.3))(vite@8.4.0)
+        version: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.8.3))(vite@8.4.1)
       vitest-browser-react:
         specifier: 'v2.0.0-beta.4 '
         version: 2.0.0-beta.4(@types/react-dom@19.2.3(@types/react@19.2.7))(@types/react@19.2.7)(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.8.3))(react-dom@19.2.3(react@19.2.3))(react@19.2.3)(vitest@5.1.2)
@@ -137,10 +137,10 @@ importers:
         version: 0.8.10(solid-js@1.9.10)
       '@vitest/browser-playwright':
         specifier: ^5.1.2
-        version: 5.1.2(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.9.3))(playwright@1.65.1)(vite@8.4.0)(vitest@5.1.2)
+        version: 5.1.2(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.9.3))(playwright@1.65.2)(vite@8.4.1)(vitest@5.1.2)
       playwright:
-        specifier: ^1.65.1
-        version: 1.65.1
+        specifier: ^1.65.2
+        version: 1.65.2
       solid-js:
         specifier: ^1.9.9
         version: 1.9.10
@@ -149,22 +149,22 @@ importers:
         version: 5.9.3
       vite-plugin-solid:
         specifier: ^2.11.9
-        version: 2.11.10(solid-js@1.9.10)(supports-color@7.2.0)(vite@8.4.0)
+        version: 2.11.10(solid-js@1.9.10)(supports-color@7.2.0)(vite@8.4.1)
       vitest:
         specifier: ^5.1.2
-        version: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.9.3))(vite@8.4.0)
+        version: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.9.3))(vite@8.4.1)
 
   examples/svelte:
     devDependencies:
       '@sveltejs/vite-plugin-svelte':
         specifier: ^7.2.0
-        version: 7.2.0(svelte@5.56.8)(vite@8.4.0)
+        version: 7.2.0(svelte@5.56.8)(vite@8.4.1)
       '@vitest/browser-playwright':
         specifier: ^5.1.2
-        version: 5.1.2(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.9.3))(playwright@1.65.1)(vite@8.4.0)(vitest@5.1.2)
+        version: 5.1.2(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.9.3))(playwright@1.65.2)(vite@8.4.1)(vitest@5.1.2)
       playwright:
-        specifier: ^1.65.1
-        version: 1.65.1
+        specifier: ^1.65.2
+        version: 1.65.2
       svelte:
         specifier: ^5.56.8
         version: 5.56.8
@@ -173,7 +173,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^5.1.2
-        version: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.9.3))(vite@8.4.0)
+        version: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.9.3))(vite@8.4.1)
       vitest-browser-svelte:
         specifier: ^2.0.0-beta.1
         version: 2.0.1(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.9.3))(svelte@5.56.8)(vitest@5.1.2)
@@ -185,34 +185,34 @@ importers:
         version: 10.4.1
       '@vitest/browser-playwright':
         specifier: ^5.1.2
-        version: 5.1.2(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.9.3))(playwright@1.65.1)(vite@8.4.0)(vitest@5.1.2)
+        version: 5.1.2(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.9.3))(playwright@1.65.2)(vite@8.4.1)(vitest@5.1.2)
       playwright:
-        specifier: ^1.65.1
-        version: 1.65.1
+        specifier: ^1.65.2
+        version: 1.65.2
       typescript:
         specifier: ^5.5.2
         version: 5.9.3
       vitest:
         specifier: ^5.1.2
-        version: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.9.3))(vite@8.4.0)
+        version: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.9.3))(vite@8.4.1)
 
   examples/vue:
     devDependencies:
       '@vitejs/plugin-vue':
         specifier: ^5.0.5
-        version: 5.2.4(vite@8.4.0)(vue@3.5.26(typescript@5.9.3))
+        version: 5.2.4(vite@8.4.1)(vue@3.5.26(typescript@5.9.3))
       '@vitest/browser-playwright':
         specifier: ^5.1.2
-        version: 5.1.2(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.9.3))(playwright@1.65.1)(vite@8.4.0)(vitest@5.1.2)
+        version: 5.1.2(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.9.3))(playwright@1.65.2)(vite@8.4.1)(vitest@5.1.2)
       playwright:
-        specifier: ^1.65.1
-        version: 1.65.1
+        specifier: ^1.65.2
+        version: 1.65.2
       typescript:
         specifier: ^5.5.2
         version: 5.9.3
       vitest:
         specifier: ^5.1.2
-        version: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.9.3))(vite@8.4.0)
+        version: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.9.3))(vite@8.4.1)
       vitest-browser-vue:
         specifier: ^2.0.0-beta.1
         version: 2.0.1(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.9.3))(vitest@5.1.2)(vue@3.5.26(typescript@5.9.3))
@@ -243,22 +243,22 @@ importers:
     devDependencies:
       '@vitejs/plugin-vue':
         specifier: ^5.1.4
-        version: 5.2.4(vite@8.4.0)(vue@3.5.26(typescript@7.0.2))
+        version: 5.2.4(vite@8.4.1)(vue@3.5.26(typescript@7.0.2))
       '@vitest/browser-playwright':
         specifier: ^5.1.2
-        version: 5.1.2(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@7.0.2))(playwright@1.65.1)(vite@8.4.0)(vitest@5.1.2)
+        version: 5.1.2(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@7.0.2))(playwright@1.65.2)(vite@8.4.1)(vitest@5.1.2)
       '@vitest/mocker':
         specifier: ^2.1.4
-        version: 2.1.9(msw@2.12.7(typescript@7.0.2))(vite@8.4.0)
+        version: 2.1.9(msw@2.12.7(typescript@7.0.2))(vite@8.4.1)
       msw:
         specifier: ^2.11.5
         version: 2.12.7(typescript@7.0.2)
       playwright:
-        specifier: ^1.65.1
-        version: 1.65.1
+        specifier: ^1.65.2
+        version: 1.65.2
       vitest:
         specifier: ^5.1.2
-        version: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@7.0.2))(vite@8.4.0)
+        version: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@7.0.2))(vite@8.4.1)
       vitest-browser-vue:
         specifier: ^2.0.0-beta.1
         version: 2.0.1(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@7.0.2))(vitest@5.1.2)(vue@3.5.26(typescript@7.0.2))
@@ -267,16 +267,16 @@ importers:
     devDependencies:
       '@vitest/browser-playwright':
         specifier: ^5.1.2
-        version: 5.1.2(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@7.0.2))(playwright@1.65.1)(vite@8.4.0)(vitest@5.1.2)
+        version: 5.1.2(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@7.0.2))(playwright@1.65.2)(vite@8.4.1)(vitest@5.1.2)
       playwright:
-        specifier: ^1.65.1
-        version: 1.65.1
+        specifier: ^1.65.2
+        version: 1.65.2
       vite:
-        specifier: ^8.4.0
-        version: 8.4.0
+        specifier: ^8.4.1
+        version: 8.4.1
       vitest:
         specifier: ^5.1.2
-        version: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@7.0.2))(vite@8.4.0)
+        version: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@7.0.2))(vite@8.4.1)
 
 packages:
 
@@ -456,7 +456,7 @@ packages:
     engines: {node: '>=16.8.0 <18.0.0 || >=18.11'}
     hasBin: true
     peerDependencies:
-      vite: ^8.4.0
+      vite: ^8.4.1
 
   '@chialab/cjs-to-esm@0.18.0':
     resolution: {integrity: sha512-fm8X9NhPO5pyUB7gxOZgwxb8lVq1UD4syDJCpqh6x4zGME6RTck7BguWZ4Zgv3GML4fQ4KZtyRwP5eoDgNGrmA==}
@@ -740,7 +740,7 @@ packages:
     resolution: {integrity: sha512-S/5GBV5dshhqzJ/N5Teiwvvj+gPZjFS12i9YAZqrlN04rKBGag5BV0tj8xOFP8j54Y8stLR5xWeP2F770gI+pg==}
     peerDependencies:
       '@marko/compiler': ^5
-      vite: ^8.4.0
+      vite: ^8.4.1
 
   '@mdx-js/mdx@3.1.1':
     resolution: {integrity: sha512-f6ZO2ifpwAQIpzGWaBQT2TXxPv6z3RBzQKpVftEWN78Vl/YweF1uwussDx8ECAXVtr3Rs89fKyG9YlzUs9DyGQ==}
@@ -1000,7 +1000,7 @@ packages:
     resolution: {integrity: sha512-ZZ5RIT2ZVXg8UxRA8VZpoT8CdpDG7RFIqOT4bELqNBp85+HKvQBbgmh3gsoW1UOQXx26TLe+ZRNKI7q281Kckw==}
     peerDependencies:
       '@babel/core': 7.x
-      vite: ^8.4.0
+      vite: ^8.4.1
 
   '@prefresh/babel-plugin@0.5.2':
     resolution: {integrity: sha512-AOl4HG6dAxWkJ5ndPHBgBa49oo/9bOiJuRDKHLSTyH+Fd9x00shTXpdiTj1W41l6oQIwUOAgJeHMn4QwIDpHkA==}
@@ -1017,7 +1017,7 @@ packages:
     resolution: {integrity: sha512-/XjURQqdRiCG3NpMmWqE9kJwrg9IchIOWHzulCfqg2sRe/8oQ1g5De7xrk9lbqPIQLn7ntBkKdqWXIj4E9YXyg==}
     peerDependencies:
       preact: ^10.4.0 || ^11.0.0-0
-      vite: ^8.4.0
+      vite: ^8.4.1
 
   '@rolldown/binding-android-arm-eabi@1.3.4':
     resolution: {integrity: sha512-xCW8CkL/ualx/SbYqeG9iK87lJCZGDQ0soE+kaORJ0Bd+pHALyE4qK7BStmEAyYWLEzZ3/biSIpA6/7GDFvzIg==}
@@ -1294,7 +1294,7 @@ packages:
     engines: {node: ^20.19 || ^22.12 || >=24}
     peerDependencies:
       svelte: ^5.46.4
-      vite: ^8.4.0
+      vite: ^8.4.1
 
   '@testing-library/dom@10.4.1':
     resolution: {integrity: sha512-o4PXJQidqJl82ckFaXUeoAW+XysPLauYI43Abki5hABd853iMhitooc6znOnczgbTYmEP6U6/y1ZyKAIsvMKGg==}
@@ -1508,7 +1508,7 @@ packages:
     peerDependencies:
       '@rolldown/plugin-babel': ^0.1.7 || ^0.2.0
       babel-plugin-react-compiler: ^1.0.0
-      vite: ^8.4.0
+      vite: ^8.4.1
     peerDependenciesMeta:
       '@rolldown/plugin-babel':
         optional: true
@@ -1519,13 +1519,13 @@ packages:
     resolution: {integrity: sha512-7Yx/SXSOcQq5HiiV3orevHUFn+pmMB4cgbEkDYgnkUWb0WfeQ/wa2yFv6D5ICiCQOVpjA7vYDXrC7AGO8yjDHA==}
     engines: {node: ^18.0.0 || >=20.0.0}
     peerDependencies:
-      vite: ^8.4.0
+      vite: ^8.4.1
       vue: ^3.2.25
 
   '@vitest/browser-playwright@5.1.2':
     resolution: {integrity: sha512-fwkxsv+FGONg0liOTRJ0zEvxf0phquLCshOM3Ufg3o/zAvb/5bN3GPT0Y/pcx6V3+skbDF7FZu++yaOChFQIjA==}
     peerDependencies:
-      playwright: ^1.65.1
+      playwright: ^1.65.2
       vitest: ^5.1.2
 
   '@vitest/browser@5.1.2':
@@ -1537,7 +1537,7 @@ packages:
     resolution: {integrity: sha512-tVL6uJgoUdi6icpxmdrn5YNo3g3Dxv+IHJBr0GXHaEdTcw3F+cPKnsXFhli6nO+f/6SDKPHEK1UN+k+TQv0Ehg==}
     peerDependencies:
       msw: ^2.4.9
-      vite: ^8.4.0
+      vite: ^8.4.1
     peerDependenciesMeta:
       msw:
         optional: true
@@ -1548,7 +1548,7 @@ packages:
     resolution: {integrity: sha512-UGc97wUIy0Ji2+9GxzHEJiOhiwkaukgE7VYcUNnjpX3sWnwQ8XogmNXX4WyOukxYgKb8Nh2XFa7KId0ZjpmVhQ==}
     peerDependencies:
       msw: ^2.4.9 || ^3.0.0
-      vite: ^8.4.0
+      vite: ^8.4.1
     peerDependenciesMeta:
       msw:
         optional: true
@@ -2794,13 +2794,13 @@ packages:
     resolution: {integrity: sha512-qcJu88Q2IWqJsDD529JKMdwGm/dvInW4HvQnRwiH9JtihJvzGOscDtHE3x1pBKeUOTysQ8kVmLnJ2kJu7yhcGA==}
     engines: {node: '>=12'}
 
-  playwright-core@1.65.1:
-    resolution: {integrity: sha512-hqPpz7blSMPxWVdoeE1yiBSzXsKiVOd2k+kjCvmUywD2GPO2Dd9HfcWnq9NN0GHbNZDFgZ9JfBFr+X5/BLo0qw==}
+  playwright-core@1.65.2:
+    resolution: {integrity: sha512-aHu9F46Mx5ha9iiB+VLZMUUtex3PBw4am9MHptc0IXaJhz++6YXsH96eEyThwCwMkIUiB8TdZcwXqnb3xKDzmA==}
     engines: {node: '>=20'}
     hasBin: true
 
-  playwright@1.65.1:
-    resolution: {integrity: sha512-vJ1FuoOrNwOKHUIVEvSt3jT1L+wjjDpwhwIstKtfvTh8XIG4FG4bIFuvNdMxi81LGfAhUgUZleVFaOLY4RIUUw==}
+  playwright@1.65.2:
+    resolution: {integrity: sha512-Bfg9lfUnqknFzjWrvz2GMckl656TWYwDHiR+T8MQK1V+Sp1D+ODuxpcsnMQ31BYH+LBiKs6kXRMInesqO8F41w==}
     engines: {node: '>=20'}
     hasBin: true
 
@@ -2816,8 +2816,8 @@ packages:
     resolution: {integrity: sha512-SoSL4+OSEtR99LHFZQiJLkT59C5B1amGO1NzTwj7TT1qCUgUO6hxOvzkOYxD+vMrXBM3XJIKzokoERdqQq/Zmg==}
     engines: {node: ^10 || ^12 || >=14}
 
-  postcss@8.5.33:
-    resolution: {integrity: sha512-RVHEU9/Pp1Fnjr/MpAJsZoADukCKhfIi15OunEYiGktIkYLkPVvC1sioWolGDS7XByMTx9m/IGbro0Js13zhnQ==}
+  postcss@8.5.34:
+    resolution: {integrity: sha512-P1Qzj0XXZjMda74C7qiVnBG90UKNbyNUAOeQRBW8X63RsIMV57gevRqjnkELdwtZ/S2/uQFksJhmwuN8xShLPw==}
     engines: {node: ^10 || ^12 || >=14}
 
   preact@10.28.1:
@@ -3055,9 +3055,9 @@ packages:
     resolution: {integrity: sha512-UXWMKhLOwVKb728IUtQPXxfYU+usdybtUrK/8uGE8CQMvrhOpwvzDBwj0QhSL7MQc7vIsISBG8VQ8+IDQxpfQA==}
     engines: {node: '>=0.10.0'}
 
-  source-map-js@1.2.2:
-    resolution: {integrity: sha512-KGj/8Y43x35aZVDtt+J4mK1hoLGHULMYfSkODJNQjNDC3oW1PqPoxMwo0pLUsWM/UEGzON/NxeHywEfNXNP3Vw==}
-    engines: {node: '>=0.10.0'}
+  source-map-js@1.3.0:
+    resolution: {integrity: sha512-pdUVfIWcK0kCgK831ibqkZDcL7I9zljjOu0TQFnA+fiQ6y1CYqYB7RkTOHHO45FGMg5P/Mvk/+4ToQ7gAYAL5Q==}
+    engines: {node: '>=6.0.0'}
 
   source-map-support@0.5.21:
     resolution: {integrity: sha512-uBHU3L3czsIyYXKX88fdrGovxdSCoTGDRZ6SYXtSRxLZUzHg5P/66Ht6uoUlHu9EZod+inXhKo3qQgwXUT/y1w==}
@@ -3308,7 +3308,7 @@ packages:
     peerDependencies:
       '@testing-library/jest-dom': ^5.16.6 || ^5.17.0 || ^6.*
       solid-js: ^1.7.2
-      vite: ^8.4.0
+      vite: ^8.4.1
     peerDependenciesMeta:
       '@testing-library/jest-dom':
         optional: true
@@ -3316,10 +3316,10 @@ packages:
   vite-prerender-plugin@0.5.12:
     resolution: {integrity: sha512-EiwhbMn+flg14EysbLTmZSzq8NGTxhytgK3bf4aGRF1evWLGwZiHiUJ1KZDvbxgKbMf2pG6fJWGEa3UZXOnR1g==}
     peerDependencies:
-      vite: ^8.4.0
+      vite: ^8.4.1
 
-  vite@8.4.0:
-    resolution: {integrity: sha512-X2nUJg+9cutlz3hzqyO6p+WTwk9H257DjwAEf9EQYUFrQbDItmetadi9gYmb+l7VDy4r3VXLUnmLTwuPmzejDw==}
+  vite@8.4.1:
+    resolution: {integrity: sha512-2bl8n3+GkKBKQQR8CZC+t+3NvjWCBNh9S0Dbfu7hr7+Jjeg71jcZk7uKF6mo8GZXjIws+Nl6jhvAfHUO320VuQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
     peerDependencies:
@@ -3364,7 +3364,7 @@ packages:
   vitefu@1.1.1:
     resolution: {integrity: sha512-B/Fegf3i8zh0yFbpzZ21amWzHmuNlLlmJT6n7bu5e+pCHUKQIfXSYokrqOBGEMMe9UG2sostKQF9mml/vYaWJQ==}
     peerDependencies:
-      vite: ^8.4.0
+      vite: ^8.4.1
     peerDependenciesMeta:
       vite:
         optional: true
@@ -3372,7 +3372,7 @@ packages:
   vitefu@1.1.3:
     resolution: {integrity: sha512-ub4okH7Z5KLjb6hDyjqrGXqWtWvoYdU3IGm/NorpgHncKoLTCfRIbvlhBm7r0YstIaQRYlp4yEbFqDcKSzXSSg==}
     peerDependencies:
-      vite: ^8.4.0
+      vite: ^8.4.1
     peerDependenciesMeta:
       vite:
         optional: true
@@ -3381,7 +3381,7 @@ packages:
     resolution: {integrity: sha512-Lr0lT9luQEa6ZRbgaH1V012rbl+h7kZcwIcfilXxjoS2x7t6N9wL8pQVlXdDb598pGbZ321OZQoek7Q43SgI4g==}
     peerDependencies:
       '@builder.io/qwik': '>=1.14.1'
-      vite: ^8.4.0
+      vite: ^8.4.1
       vitest: ^5.1.2
 
   vitest-browser-react@2.0.0-beta.4:
@@ -3426,7 +3426,7 @@ packages:
       '@vitest/ui': 5.1.2
       happy-dom: '*'
       jsdom: '*'
-      vite: ^8.4.0
+      vite: ^8.4.1
     peerDependenciesMeta:
       '@edge-runtime/vm':
         optional: true
@@ -3838,7 +3838,7 @@ snapshots:
       undici: 7.16.0
       valibot: 1.2.0(typescript@5.8.3)
       vfile: 6.0.3
-      vite: 8.4.0
+      vite: 8.4.1
       vite-imagetools: 9.0.2(rollup@4.62.3)
       zod: 3.25.48
     transitivePeerDependencies:
@@ -3858,12 +3858,12 @@ snapshots:
       - typescript
       - yaml
 
-  '@builder.io/qwik@1.20.0(vite@8.4.0)':
+  '@builder.io/qwik@1.20.0(vite@8.4.1)':
     dependencies:
       csstype: 3.2.3
       launch-editor: 2.12.0
       rollup: 4.62.3
-      vite: 8.4.0
+      vite: 8.4.1
 
   '@chialab/cjs-to-esm@0.18.0':
     dependencies:
@@ -4110,7 +4110,7 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  '@marko/vite@4.1.20(@marko/compiler@5.39.46(supports-color@7.2.0))(vite@8.4.0)':
+  '@marko/vite@4.1.20(@marko/compiler@5.39.46(supports-color@7.2.0))(vite@8.4.1)':
     dependencies:
       '@chialab/cjs-to-esm': 0.18.0
       '@marko/compiler': 5.39.46(supports-color@7.2.0)
@@ -4121,7 +4121,7 @@ snapshots:
       htmlparser2: 9.1.0
       resolve: 1.22.11
       resolve.exports: 2.0.3
-      vite: 8.4.0
+      vite: 8.4.1
 
   '@mdx-js/mdx@3.1.1(supports-color@7.2.0)':
     dependencies:
@@ -4314,19 +4314,19 @@ snapshots:
 
   '@polka/url@1.0.0-next.29': {}
 
-  '@preact/preset-vite@2.10.6(@babel/core@7.28.5(supports-color@7.2.0))(preact@10.28.1)(rollup@4.62.3)(supports-color@7.2.0)(vite@8.4.0)':
+  '@preact/preset-vite@2.10.6(@babel/core@7.28.5(supports-color@7.2.0))(preact@10.28.1)(rollup@4.62.3)(supports-color@7.2.0)(vite@8.4.1)':
     dependencies:
       '@babel/core': 7.28.5(supports-color@7.2.0)
       '@babel/plugin-transform-react-jsx': 7.27.1(@babel/core@7.28.5(supports-color@7.2.0))(supports-color@7.2.0)
       '@babel/plugin-transform-react-jsx-development': 7.27.1(@babel/core@7.28.5(supports-color@7.2.0))(supports-color@7.2.0)
-      '@prefresh/vite': 2.4.11(preact@10.28.1)(supports-color@7.2.0)(vite@8.4.0)
+      '@prefresh/vite': 2.4.11(preact@10.28.1)(supports-color@7.2.0)(vite@8.4.1)
       '@rollup/pluginutils': 5.3.0(rollup@4.62.3)
       babel-plugin-transform-hook-names: 1.0.2(@babel/core@7.28.5(supports-color@7.2.0))
       debug: 4.4.3(supports-color@7.2.0)
       magic-string: 0.30.21
       picocolors: 1.1.1
-      vite: 8.4.0
-      vite-prerender-plugin: 0.5.12(vite@8.4.0)
+      vite: 8.4.1
+      vite-prerender-plugin: 0.5.12(vite@8.4.1)
       zimmerframe: 1.1.4
     transitivePeerDependencies:
       - preact
@@ -4341,7 +4341,7 @@ snapshots:
 
   '@prefresh/utils@1.2.1': {}
 
-  '@prefresh/vite@2.4.11(preact@10.28.1)(supports-color@7.2.0)(vite@8.4.0)':
+  '@prefresh/vite@2.4.11(preact@10.28.1)(supports-color@7.2.0)(vite@8.4.1)':
     dependencies:
       '@babel/core': 7.28.5(supports-color@7.2.0)
       '@prefresh/babel-plugin': 0.5.2
@@ -4349,7 +4349,7 @@ snapshots:
       '@prefresh/utils': 1.2.1
       '@rollup/pluginutils': 4.2.1
       preact: 10.28.1
-      vite: 8.4.0
+      vite: 8.4.1
     transitivePeerDependencies:
       - supports-color
 
@@ -4502,14 +4502,14 @@ snapshots:
     dependencies:
       acorn: 8.15.0
 
-  '@sveltejs/vite-plugin-svelte@7.2.0(svelte@5.56.8)(vite@8.4.0)':
+  '@sveltejs/vite-plugin-svelte@7.2.0(svelte@5.56.8)(vite@8.4.1)':
     dependencies:
       deepmerge: 4.3.1
       magic-string: 0.30.21
       obug: 2.1.1
       svelte: 5.56.8
-      vite: 8.4.0
-      vitefu: 1.1.3(vite@8.4.0)
+      vite: 8.4.1
+      vitefu: 1.1.3(vite@8.4.1)
 
   '@testing-library/dom@10.4.1':
     dependencies:
@@ -4675,28 +4675,28 @@ snapshots:
 
   '@ungap/structured-clone@1.3.0': {}
 
-  '@vitejs/plugin-react@6.0.4(vite@8.4.0)':
+  '@vitejs/plugin-react@6.0.4(vite@8.4.1)':
     dependencies:
       '@rolldown/pluginutils': 1.0.1
-      vite: 8.4.0
+      vite: 8.4.1
 
-  '@vitejs/plugin-vue@5.2.4(vite@8.4.0)(vue@3.5.26(typescript@5.9.3))':
+  '@vitejs/plugin-vue@5.2.4(vite@8.4.1)(vue@3.5.26(typescript@5.9.3))':
     dependencies:
-      vite: 8.4.0
+      vite: 8.4.1
       vue: 3.5.26(typescript@5.9.3)
 
-  '@vitejs/plugin-vue@5.2.4(vite@8.4.0)(vue@3.5.26(typescript@7.0.2))':
+  '@vitejs/plugin-vue@5.2.4(vite@8.4.1)(vue@3.5.26(typescript@7.0.2))':
     dependencies:
-      vite: 8.4.0
+      vite: 8.4.1
       vue: 3.5.26(typescript@7.0.2)
 
-  '@vitest/browser-playwright@5.1.2(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.8.3))(playwright@1.65.1)(vite@8.4.0)(vitest@5.1.2)':
+  '@vitest/browser-playwright@5.1.2(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.8.3))(playwright@1.65.2)(vite@8.4.1)(vitest@5.1.2)':
     dependencies:
-      '@vitest/browser': 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.8.3))(vite@8.4.0)(vitest@5.1.2)
-      '@vitest/mocker': 5.1.2(msw@2.12.7(typescript@5.8.3))(vite@8.4.0)
-      playwright: 1.65.1
+      '@vitest/browser': 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.8.3))(vite@8.4.1)(vitest@5.1.2)
+      '@vitest/mocker': 5.1.2(msw@2.12.7(typescript@5.8.3))(vite@8.4.1)
+      playwright: 1.65.2
       tinyrainbow: 3.2.0
-      vitest: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.8.3))(vite@8.4.0)
+      vitest: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.8.3))(vite@8.4.1)
     transitivePeerDependencies:
       - '@vitest/ui'
       - bufferutil
@@ -4705,13 +4705,13 @@ snapshots:
       - utf-8-validate
       - vite
 
-  '@vitest/browser-playwright@5.1.2(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.9.3))(playwright@1.65.1)(vite@8.4.0)(vitest@5.1.2)':
+  '@vitest/browser-playwright@5.1.2(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.9.3))(playwright@1.65.2)(vite@8.4.1)(vitest@5.1.2)':
     dependencies:
-      '@vitest/browser': 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.9.3))(vite@8.4.0)(vitest@5.1.2)
-      '@vitest/mocker': 5.1.2(msw@2.12.7(typescript@5.9.3))(vite@8.4.0)
-      playwright: 1.65.1
+      '@vitest/browser': 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.9.3))(vite@8.4.1)(vitest@5.1.2)
+      '@vitest/mocker': 5.1.2(msw@2.12.7(typescript@5.9.3))(vite@8.4.1)
+      playwright: 1.65.2
       tinyrainbow: 3.2.0
-      vitest: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.9.3))(vite@8.4.0)
+      vitest: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.9.3))(vite@8.4.1)
     transitivePeerDependencies:
       - '@vitest/ui'
       - bufferutil
@@ -4720,13 +4720,13 @@ snapshots:
       - utf-8-validate
       - vite
 
-  '@vitest/browser-playwright@5.1.2(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@7.0.2))(playwright@1.65.1)(vite@8.4.0)(vitest@5.1.2)':
+  '@vitest/browser-playwright@5.1.2(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@7.0.2))(playwright@1.65.2)(vite@8.4.1)(vitest@5.1.2)':
     dependencies:
-      '@vitest/browser': 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@7.0.2))(vite@8.4.0)(vitest@5.1.2)
-      '@vitest/mocker': 5.1.2(msw@2.12.7(typescript@7.0.2))(vite@8.4.0)
-      playwright: 1.65.1
+      '@vitest/browser': 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@7.0.2))(vite@8.4.1)(vitest@5.1.2)
+      '@vitest/mocker': 5.1.2(msw@2.12.7(typescript@7.0.2))(vite@8.4.1)
+      playwright: 1.65.2
       tinyrainbow: 3.2.0
-      vitest: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@7.0.2))(vite@8.4.0)
+      vitest: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@7.0.2))(vite@8.4.1)
     transitivePeerDependencies:
       - '@vitest/ui'
       - bufferutil
@@ -4735,17 +4735,17 @@ snapshots:
       - utf-8-validate
       - vite
 
-  '@vitest/browser@5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.8.3))(vite@8.4.0)(vitest@5.1.2)':
+  '@vitest/browser@5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.8.3))(vite@8.4.1)(vitest@5.1.2)':
     dependencies:
       '@blazediff/core': 1.10.0
-      '@vitest/mocker': 5.1.2(msw@2.12.7(typescript@5.8.3))(vite@8.4.0)
+      '@vitest/mocker': 5.1.2(msw@2.12.7(typescript@5.8.3))(vite@8.4.1)
       '@vitest/ui': 5.1.2(@vitest/browser-playwright@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.8.3))(vitest@5.1.2)
       '@vitest/utils': 5.1.2
       magic-string: 1.4.5
       pngjs: 7.0.0
       sirv: 3.0.2
       tinyrainbow: 3.2.0
-      vitest: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.8.3))(vite@8.4.0)
+      vitest: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.8.3))(vite@8.4.1)
       ws: 8.23.1
     transitivePeerDependencies:
       - '@vitest/browser-playwright'
@@ -4756,17 +4756,17 @@ snapshots:
       - utf-8-validate
       - vite
 
-  '@vitest/browser@5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.9.3))(vite@8.4.0)(vitest@5.1.2)':
+  '@vitest/browser@5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.9.3))(vite@8.4.1)(vitest@5.1.2)':
     dependencies:
       '@blazediff/core': 1.10.0
-      '@vitest/mocker': 5.1.2(msw@2.12.7(typescript@5.9.3))(vite@8.4.0)
+      '@vitest/mocker': 5.1.2(msw@2.12.7(typescript@5.9.3))(vite@8.4.1)
       '@vitest/ui': 5.1.2(@vitest/browser-playwright@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.9.3))(vitest@5.1.2)
       '@vitest/utils': 5.1.2
       magic-string: 1.4.5
       pngjs: 7.0.0
       sirv: 3.0.2
       tinyrainbow: 3.2.0
-      vitest: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.9.3))(vite@8.4.0)
+      vitest: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.9.3))(vite@8.4.1)
       ws: 8.23.1
     transitivePeerDependencies:
       - '@vitest/browser-playwright'
@@ -4777,17 +4777,17 @@ snapshots:
       - utf-8-validate
       - vite
 
-  '@vitest/browser@5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@7.0.2))(vite@8.4.0)(vitest@5.1.2)':
+  '@vitest/browser@5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@7.0.2))(vite@8.4.1)(vitest@5.1.2)':
     dependencies:
       '@blazediff/core': 1.10.0
-      '@vitest/mocker': 5.1.2(msw@2.12.7(typescript@7.0.2))(vite@8.4.0)
+      '@vitest/mocker': 5.1.2(msw@2.12.7(typescript@7.0.2))(vite@8.4.1)
       '@vitest/ui': 5.1.2(@vitest/browser-playwright@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@7.0.2))(vitest@5.1.2)
       '@vitest/utils': 5.1.2
       magic-string: 1.4.5
       pngjs: 7.0.0
       sirv: 3.0.2
       tinyrainbow: 3.2.0
-      vitest: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@7.0.2))(vite@8.4.0)
+      vitest: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@7.0.2))(vite@8.4.1)
       ws: 8.23.1
     transitivePeerDependencies:
       - '@vitest/browser-playwright'
@@ -4798,16 +4798,16 @@ snapshots:
       - utf-8-validate
       - vite
 
-  '@vitest/mocker@2.1.9(msw@2.12.7(typescript@7.0.2))(vite@8.4.0)':
+  '@vitest/mocker@2.1.9(msw@2.12.7(typescript@7.0.2))(vite@8.4.1)':
     dependencies:
       '@vitest/spy': 2.1.9
       estree-walker: 3.0.3
       magic-string: 0.30.21
     optionalDependencies:
       msw: 2.12.7(typescript@7.0.2)
-      vite: 8.4.0
+      vite: 8.4.1
 
-  '@vitest/mocker@5.1.2(msw@2.12.7(typescript@5.8.3))(vite@8.4.0)':
+  '@vitest/mocker@5.1.2(msw@2.12.7(typescript@5.8.3))(vite@8.4.1)':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/spy': 5.1.2
@@ -4815,9 +4815,9 @@ snapshots:
       magic-string: 1.4.5
     optionalDependencies:
       msw: 2.12.7(typescript@5.8.3)
-      vite: 8.4.0
+      vite: 8.4.1
 
-  '@vitest/mocker@5.1.2(msw@2.12.7(typescript@5.9.3))(vite@8.4.0)':
+  '@vitest/mocker@5.1.2(msw@2.12.7(typescript@5.9.3))(vite@8.4.1)':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/spy': 5.1.2
@@ -4825,9 +4825,9 @@ snapshots:
       magic-string: 1.4.5
     optionalDependencies:
       msw: 2.12.7(typescript@5.9.3)
-      vite: 8.4.0
+      vite: 8.4.1
 
-  '@vitest/mocker@5.1.2(msw@2.12.7(typescript@7.0.2))(vite@8.4.0)':
+  '@vitest/mocker@5.1.2(msw@2.12.7(typescript@7.0.2))(vite@8.4.1)':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/spy': 5.1.2
@@ -4835,7 +4835,7 @@ snapshots:
       magic-string: 1.4.5
     optionalDependencies:
       msw: 2.12.7(typescript@7.0.2)
-      vite: 8.4.0
+      vite: 8.4.1
 
   '@vitest/pretty-format@5.1.2':
     dependencies:
@@ -4855,7 +4855,7 @@ snapshots:
       pathe: 2.0.3
       sirv: 3.0.2
       tinyrainbow: 3.2.0
-      vitest: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.8.3))(vite@8.4.0)
+      vitest: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.8.3))(vite@8.4.1)
     transitivePeerDependencies:
       - '@vitest/browser-playwright'
       - jsdom
@@ -4869,7 +4869,7 @@ snapshots:
       pathe: 2.0.3
       sirv: 3.0.2
       tinyrainbow: 3.2.0
-      vitest: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.9.3))(vite@8.4.0)
+      vitest: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.9.3))(vite@8.4.1)
     transitivePeerDependencies:
       - '@vitest/browser-playwright'
       - jsdom
@@ -4883,7 +4883,7 @@ snapshots:
       pathe: 2.0.3
       sirv: 3.0.2
       tinyrainbow: 3.2.0
-      vitest: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@7.0.2))(vite@8.4.0)
+      vitest: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@7.0.2))(vite@8.4.1)
     transitivePeerDependencies:
       - '@vitest/browser-playwright'
       - jsdom
@@ -6445,11 +6445,11 @@ snapshots:
 
   picomatch@4.0.7: {}
 
-  playwright-core@1.65.1: {}
+  playwright-core@1.65.2: {}
 
-  playwright@1.65.1:
+  playwright@1.65.2:
     dependencies:
-      playwright-core: 1.65.1
+      playwright-core: 1.65.2
 
   pngjs@7.0.0: {}
 
@@ -6461,11 +6461,11 @@ snapshots:
       picocolors: 1.1.1
       source-map-js: 1.2.1
 
-  postcss@8.5.33:
+  postcss@8.5.34:
     dependencies:
       nanoid: 3.3.20
       picocolors: 1.1.1
-      source-map-js: 1.2.2
+      source-map-js: 1.3.0
 
   preact@10.28.1: {}
 
@@ -6798,7 +6798,7 @@ snapshots:
 
   source-map-js@1.2.1: {}
 
-  source-map-js@1.2.2: {}
+  source-map-js@1.3.0: {}
 
   source-map-support@0.5.21:
     dependencies:
@@ -7065,7 +7065,7 @@ snapshots:
     transitivePeerDependencies:
       - rollup
 
-  vite-plugin-solid@2.11.10(solid-js@1.9.10)(supports-color@7.2.0)(vite@8.4.0):
+  vite-plugin-solid@2.11.10(solid-js@1.9.10)(supports-color@7.2.0)(vite@8.4.1):
     dependencies:
       '@babel/core': 7.28.5(supports-color@7.2.0)
       '@types/babel__core': 7.20.5
@@ -7073,12 +7073,12 @@ snapshots:
       merge-anything: 5.1.7
       solid-js: 1.9.10
       solid-refresh: 0.6.3(solid-js@1.9.10)(supports-color@7.2.0)
-      vite: 8.4.0
-      vitefu: 1.1.1(vite@8.4.0)
+      vite: 8.4.1
+      vitefu: 1.1.1(vite@8.4.1)
     transitivePeerDependencies:
       - supports-color
 
-  vite-prerender-plugin@0.5.12(vite@8.4.0):
+  vite-prerender-plugin@0.5.12(vite@8.4.1):
     dependencies:
       kolorist: 1.8.0
       magic-string: 0.30.21
@@ -7086,36 +7086,36 @@ snapshots:
       simple-code-frame: 1.3.0
       source-map: 0.7.6
       stack-trace: 1.0.0-pre2
-      vite: 8.4.0
+      vite: 8.4.1
 
-  vite@8.4.0:
+  vite@8.4.1:
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
-      postcss: 8.5.33
+      postcss: 8.5.34
       rolldown: 1.3.4
       tinyglobby: 0.2.17
     optionalDependencies:
       fsevents: 2.3.3
       napi-windows-process-start-time: 0.1.0
 
-  vitefu@1.1.1(vite@8.4.0):
+  vitefu@1.1.1(vite@8.4.1):
     optionalDependencies:
-      vite: 8.4.0
+      vite: 8.4.1
 
-  vitefu@1.1.3(vite@8.4.0):
+  vitefu@1.1.3(vite@8.4.1):
     optionalDependencies:
-      vite: 8.4.0
+      vite: 8.4.1
 
-  vitest-browser-qwik@0.1.0(@builder.io/qwik@1.20.0(vite@8.4.0))(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0(supports-color@7.2.0))(msw@2.12.7(typescript@5.8.3))(vite@8.4.0)(vitest@5.1.2):
+  vitest-browser-qwik@0.1.0(@builder.io/qwik@1.20.0(vite@8.4.1))(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0(supports-color@7.2.0))(msw@2.12.7(typescript@5.8.3))(vite@8.4.1)(vitest@5.1.2):
     dependencies:
-      '@builder.io/qwik': 1.20.0(vite@8.4.0)
+      '@builder.io/qwik': 1.20.0(vite@8.4.1)
       '@oxc-project/types': 0.95.0
       magic-string: 0.30.21
       oxc-parser: 0.95.0
       oxc-resolver: 11.16.2
-      vite: 8.4.0
-      vitest: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.8.3))(vite@8.4.0)
+      vite: 8.4.1
+      vitest: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.8.3))(vite@8.4.1)
     transitivePeerDependencies:
       - '@vitest/browser-playwright'
       - '@vitest/ui'
@@ -7126,7 +7126,7 @@ snapshots:
     dependencies:
       react: 19.2.3
       react-dom: 19.2.3(react@19.2.3)
-      vitest: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.8.3))(vite@8.4.0)
+      vitest: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.8.3))(vite@8.4.1)
     optionalDependencies:
       '@types/react': 19.2.7
       '@types/react-dom': 19.2.3(@types/react@19.2.7)
@@ -7139,7 +7139,7 @@ snapshots:
   vitest-browser-svelte@2.0.1(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.9.3))(svelte@5.56.8)(vitest@5.1.2):
     dependencies:
       svelte: 5.56.8
-      vitest: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.9.3))(vite@8.4.0)
+      vitest: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.9.3))(vite@8.4.1)
     transitivePeerDependencies:
       - '@vitest/browser-playwright'
       - '@vitest/ui'
@@ -7149,7 +7149,7 @@ snapshots:
   vitest-browser-vue@2.0.1(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.9.3))(vitest@5.1.2)(vue@3.5.26(typescript@5.9.3)):
     dependencies:
       '@vue/test-utils': 2.4.6
-      vitest: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.9.3))(vite@8.4.0)
+      vitest: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.9.3))(vite@8.4.1)
       vue: 3.5.26(typescript@5.9.3)
     transitivePeerDependencies:
       - '@vitest/browser-playwright'
@@ -7160,7 +7160,7 @@ snapshots:
   vitest-browser-vue@2.0.1(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@7.0.2))(vitest@5.1.2)(vue@3.5.26(typescript@7.0.2)):
     dependencies:
       '@vue/test-utils': 2.4.6
-      vitest: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@7.0.2))(vite@8.4.0)
+      vitest: 5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@7.0.2))(vite@8.4.1)
       vue: 3.5.26(typescript@7.0.2)
     transitivePeerDependencies:
       - '@vitest/browser-playwright'
@@ -7168,10 +7168,10 @@ snapshots:
       - jsdom
       - msw
 
-  vitest@5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.8.3))(vite@8.4.0):
+  vitest@5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.8.3))(vite@8.4.1):
     dependencies:
       '@types/chai': 5.2.3
-      '@vitest/mocker': 5.1.2(msw@2.12.7(typescript@5.8.3))(vite@8.4.0)
+      '@vitest/mocker': 5.1.2(msw@2.12.7(typescript@5.8.3))(vite@8.4.1)
       chai: 6.3.0
       es-module-lexer: 2.3.2
       expect-type: 1.4.0
@@ -7182,19 +7182,19 @@ snapshots:
       tinybench: 6.2.5
       tinyexec: 1.3.1
       tinyglobby: 0.2.17
-      vite: 8.4.0
+      vite: 8.4.1
       why-is-node-running: 3.2.1
     optionalDependencies:
-      '@vitest/browser-playwright': 5.1.2(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.8.3))(playwright@1.65.1)(vite@8.4.0)(vitest@5.1.2)
+      '@vitest/browser-playwright': 5.1.2(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.8.3))(playwright@1.65.2)(vite@8.4.1)(vitest@5.1.2)
       '@vitest/ui': 5.1.2(@vitest/browser-playwright@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.8.3))(vitest@5.1.2)
       jsdom: 26.1.0(supports-color@7.2.0)
     transitivePeerDependencies:
       - msw
 
-  vitest@5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.9.3))(vite@8.4.0):
+  vitest@5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.9.3))(vite@8.4.1):
     dependencies:
       '@types/chai': 5.2.3
-      '@vitest/mocker': 5.1.2(msw@2.12.7(typescript@5.9.3))(vite@8.4.0)
+      '@vitest/mocker': 5.1.2(msw@2.12.7(typescript@5.9.3))(vite@8.4.1)
       chai: 6.3.0
       es-module-lexer: 2.3.2
       expect-type: 1.4.0
@@ -7205,19 +7205,19 @@ snapshots:
       tinybench: 6.2.5
       tinyexec: 1.3.1
       tinyglobby: 0.2.17
-      vite: 8.4.0
+      vite: 8.4.1
       why-is-node-running: 3.2.1
     optionalDependencies:
-      '@vitest/browser-playwright': 5.1.2(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.9.3))(playwright@1.65.1)(vite@8.4.0)(vitest@5.1.2)
+      '@vitest/browser-playwright': 5.1.2(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.9.3))(playwright@1.65.2)(vite@8.4.1)(vitest@5.1.2)
       '@vitest/ui': 5.1.2(@vitest/browser-playwright@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@5.9.3))(vitest@5.1.2)
       jsdom: 26.1.0(supports-color@7.2.0)
     transitivePeerDependencies:
       - msw
 
-  vitest@5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@7.0.2))(vite@8.4.0):
+  vitest@5.1.2(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@7.0.2))(vite@8.4.1):
     dependencies:
       '@types/chai': 5.2.3
-      '@vitest/mocker': 5.1.2(msw@2.12.7(typescript@7.0.2))(vite@8.4.0)
+      '@vitest/mocker': 5.1.2(msw@2.12.7(typescript@7.0.2))(vite@8.4.1)
       chai: 6.3.0
       es-module-lexer: 2.3.2
       expect-type: 1.4.0
@@ -7228,10 +7228,10 @@ snapshots:
       tinybench: 6.2.5
       tinyexec: 1.3.1
       tinyglobby: 0.2.17
-      vite: 8.4.0
+      vite: 8.4.1
       why-is-node-running: 3.2.1
     optionalDependencies:
-      '@vitest/browser-playwright': 5.1.2(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@7.0.2))(playwright@1.65.1)(vite@8.4.0)(vitest@5.1.2)
+      '@vitest/browser-playwright': 5.1.2(@vitest/ui@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@7.0.2))(playwright@1.65.2)(vite@8.4.1)(vitest@5.1.2)
       '@vitest/ui': 5.1.2(@vitest/browser-playwright@5.1.2)(jsdom@26.1.0)(msw@2.12.7(typescript@7.0.2))(vitest@5.1.2)
       jsdom: 26.1.0(supports-color@7.2.0)
     transitivePeerDependencies:
